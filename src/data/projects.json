@@ -32,6 +32,24 @@
     "openMessage": "🍇 Visit jamhacks.ca"
   },
   {
+    "id": "qnxplorer",
+    "name": "🏎 QNXplorer",
+    "description": [
+      "QNXplorer is a voice-controlled rover built on QNX RTOS with a spatial memory of it's surroundings, which pathfinds to objects using A*.",
+      "In order to squeeze three models on the Raspberry Pi 5, I scheduled the inferences to only run one model at a time depending on the car's state, and overrode the fan's system to constantly run on full blast.",
+      "You can view a video of QNXplorer on the Devpost link below."
+    ],
+    "techStack": [
+      "OpenAI",
+      "Google AI Platform",
+      "Flask",
+      "Next.js",
+      "SQLite"
+    ],
+    "demo": "https://devpost.com/software/qnxplorer",
+    "openMessage": "🏎 Open in Devpost"
+  },
+  {
     "id": "faunadex",
     "name": "🐻 FaunaDex",
     "description": [
@@ -101,7 +119,7 @@
   },
   {
     "id": "nimbus",
-    "name": "🚁 Nimbus",
+    "name": "☁️ Nimbus",
     "description": [
       "Nimbus puts the power of precise drone flight into the hands (or lack thereof, it's hands-free!) of anyone by combining voice and camera input to convert what you see into precise drone actions.",
       "When given a command, it leverages Freesolo's LLM fine-tuning to handle contextual prompts like: \"fly to the pillar in the distance\" and convert verbal instructions into drone actions."
