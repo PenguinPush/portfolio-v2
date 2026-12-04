@@ -4,7 +4,7 @@ const diamondListClass =
   'group ease-out-back diamond-list-decoration relative pr-2 transition duration-300 hover:translate-x-1 active:translate-x-1 md:pr-4';
 
 const arrowListClass =
-  'group ease-out-back arrow-list-decoration relative translate-x-4 m-1 transition duration-300 hover:translate-x-5 active:translate-x-5';
+  'group ease-out-back arrow-list-decoration relative translate-x-4 m-2 transition duration-300 hover:translate-x-5 active:translate-x-5';
 
 export default function AboutPage({}) {
   return (
@@ -34,11 +34,11 @@ export default function AboutPage({}) {
             organizing Canada&#39;s largest AI hackathon with{' '}
             <Link
               className="hover-highlight-red"
-              content="📊 UW DSC"
+              content="📊 UW Data Science"
               href="https://www.uwdatascience.ca/"
               target="_blank"
             >
-              📈 UW DSC
+              📈 UW Data Science
             </Link>{' '}
           </p>
 
@@ -76,26 +76,25 @@ export default function AboutPage({}) {
             using vector searches; classifying 9,000+ species without per-animal training
           </p>
           <p className={arrowListClass}>
+            built an {' '}
+            <Link
+              className="hover-highlight-red"
+              content="🏎 autonomously navigating car"
+              href="/projects/#qnxplorer"
+            >
+              🏎 autonomously navigating car
+            </Link>{' '} that maps its surroundings in 3D, inferencing three local models simultaneously
+          </p>
+          <p className={arrowListClass}>
             made a blender-inspired{' '}
             <Link
               className="hover-highlight-red"
-              content="⚙️ agentic workflow builder"
+              content="⚙️ api workflow builder"
               href="/projects/#protosynthesis"
             >
-              ⚙️ agentic workflow builder
+              ⚙️ api workflow builder
             </Link>
             {''} for prototyping
-          </p>
-          <p className={arrowListClass}>
-            automated{' '}
-            <Link
-              className="hover-highlight-red"
-              content="🏸 badminton scoring"
-              href="/projects/#goodminton"
-            >
-              🏸 badminton scoring
-            </Link>
-            {''} using a physics-informed CV model
           </p>
           <p className={arrowListClass}>
             replicated{' '}
@@ -112,8 +111,12 @@ export default function AboutPage({}) {
         <h2 className={diamondListClass}>
           <strong>stats breakdown:</strong>
           <p className={arrowListClass}>10x hackathons won (in a row), 4 organized, 3 judged</p>
-          <p className={arrowListClass}>AIME &#39;25 qualifier, Ivy League Model UN champion, 1560 SAT</p>
-          <p className={arrowListClass}>programming since age 9, shipping games on the Google Play Store</p>
+          <p className={arrowListClass}>
+            AIME &#39;25 qualifier, Ivy League Model UN champion, 1560 SAT
+          </p>
+          <p className={arrowListClass}>
+            programming since age 9, shipping games on the Google Play Store
+          </p>
         </h2>
       </ul>
     </div>
