@@ -20,10 +20,9 @@ const portraits = [
   ],
 ];
 
-export default function AndrewPortrait({}) {
+export default function AndrewPortrait({ containerRef }) {
   const { isMobile, portraitState, setPortraitState } = useAppContext();
   const [activePortrait, setActivePortrait] = useState([0, 2]);
-  const containerRef = useRef(null);
   const imageRefs = useRef({});
 
   const latest = useRef({ isMobile, portraitState, activePortrait });
@@ -42,7 +41,6 @@ export default function AndrewPortrait({}) {
       if (!containerRef.current) return;
       const { isMobile, portraitState, activePortrait } = latest.current;
 
-      // Schedule at most one wake-up, instead of one per pointer event
       if (portraitState === 0 && wakeTimeout.current === null) {
         wakeTimeout.current = setTimeout(() => {
           setPortraitState(1);
