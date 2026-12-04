@@ -2,8 +2,10 @@ import BackgroundCircle from '@/components/backgroundCircle';
 import AndrewPortrait from '@/components/andrewPortrait';
 import NavButtonPair from '@/components/navButtonPair';
 import Footer from '@/components/footer';
+import SantaHat from '@/components/santaHat';
 
 import { Nunito_Sans } from 'next/font/google';
+import { useRef } from 'react';
 import Image from 'next/image';
 import Head from 'next/head';
 import Link from 'next/link';
@@ -21,6 +23,7 @@ export default function Layout({
   clickModifier,
   setClickModifier,
 }) {
+  const portraitRef = useRef(null);
   return (
     <div>
       <Head>
@@ -81,7 +84,8 @@ export default function Layout({
             </div>
           </div>
           <div className="h-[65vw] md:h-0" aria-hidden="true"></div>
-          <AndrewPortrait aria-hidden="true" />
+          <AndrewPortrait containerRef={portraitRef} aria-hidden="true"/>
+          {/*<SantaHat portraitRef={portraitRef} />*/}
         </div>
       </div>
     </div>
