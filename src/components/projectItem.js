@@ -47,7 +47,7 @@ export default function ProjectItem({
   return (
     <div
       ref={projectRef}
-      className="ease-out-back relative left-1/2 flex h-55 -translate-x-1/2 flex-col overflow-hidden rounded-2xl transition-all duration-300 md:h-65"
+      className="ease-out-back relative left-1/2 flex h-55 -translate-x-1/2 flex-col overflow-hidden rounded-2xl transition-all duration-300 md:h-70"
       style={{
         width: `${100 + hoverModifier + clickModifier}%`,
         willChange: 'width',
