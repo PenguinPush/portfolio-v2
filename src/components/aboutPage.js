@@ -85,7 +85,7 @@ export default function AboutPage({}) {
             >
               🫀 predict heart attacks
             </Link>
-            {''} for a Canadian–Indian government-led{' '}
+            {''} for a Canadian–Indian {' '}
             <Link
               className="hover-highlight-red"
               content="🇮🇳 diplomatic event"
@@ -93,7 +93,7 @@ export default function AboutPage({}) {
               target="_blank"
             >
               🇨🇦 diplomatic event
-            </Link>{' '} with federal ministers
+            </Link>{' '} by invitation of the Prime Minister's Office
           </p>
           <p className={arrowListClass}>
             scaled{' '}
