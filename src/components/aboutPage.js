@@ -31,7 +31,16 @@ export default function AboutPage({}) {
         <h2 className={diamondListClass}>
           <strong>currently i&#39;m...</strong>
           <p className={arrowListClass}>
-            organizing Canada&#39;s largest AI hackathon with{' '}
+            organizing Canada&#39;s largest{' '}
+            <Link
+              className="hover-highlight-red"
+              content="📈 AI Hackathon"
+              href="https://cxc.uwdatascience.ca/"
+              target="_blank"
+            >
+              📊 AI Hackathon
+            </Link>{' '}
+            w/{' '}
             <Link
               className="hover-highlight-red"
               content="📊 UW Data Science"
@@ -76,14 +85,15 @@ export default function AboutPage({}) {
             using vector searches; classifying 9,000+ species without per-animal training
           </p>
           <p className={arrowListClass}>
-            built an {' '}
+            built an{' '}
             <Link
               className="hover-highlight-red"
               content="🏎 autonomously navigating car"
               href="/projects/#qnxplorer"
             >
               🏎 autonomously navigating car
-            </Link>{' '} that maps its surroundings in 3D, inferencing three local models simultaneously
+            </Link>{' '}
+            that maps its surroundings in 3D, inferencing three local models simultaneously
           </p>
           <p className={arrowListClass}>
             made a blender-inspired{' '}
