@@ -74,17 +74,6 @@ export default function AboutPage({}) {
             organizer & lead software engineer
           </p>
           <p className={arrowListClass}>
-            built a semantic animal{' '}
-            <Link
-              className="hover-highlight-red"
-              content="🐼️ identification pipeline"
-              href="/projects/#faunadex"
-            >
-              🐻 identification pipeline
-            </Link>{' '}
-            using vector searches; classifying 9,000+ species without per-animal training
-          </p>
-          <p className={arrowListClass}>
             built an{' '}
             <Link
               className="hover-highlight-red"
@@ -94,6 +83,36 @@ export default function AboutPage({}) {
               🏎 autonomously navigating car
             </Link>{' '}
             that maps its surroundings in 3D, inferencing three local models simultaneously
+          </p>
+          <p className={arrowListClass}>
+            trained a model to{' '}
+            <Link
+              className="hover-highlight-red"
+              content="💥 predict heart attacks"
+              href="/projects/#cardiovascular"
+            >
+              🫀 predict heart attacks
+            </Link>
+            {''} for a Canadian–Indian government-led{' '}
+            <Link
+              className="hover-highlight-red"
+              content="🇮🇳 diplomatic event"
+              href="https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security#:~:text=Canada%2DIndia%20Artificial,the%20two%20countries."
+              target="_blank"
+            >
+              🇨🇦 diplomatic event
+            </Link>{' '} with federal ministers
+          </p>
+          <p className={arrowListClass}>
+            built a semantic animal{' '}
+            <Link
+              className="hover-highlight-red"
+              content="🐼️ identification pipeline"
+              href="/projects/#faunadex"
+            >
+              🐻 identification pipeline
+            </Link>{' '}
+            using vector searches; classifying 9,000+ species without per-animal training
           </p>
           <p className={arrowListClass}>
             made a blender-inspired{' '}
@@ -106,21 +125,10 @@ export default function AboutPage({}) {
             </Link>
             {''} for prototyping
           </p>
-          <p className={arrowListClass}>
-            replicated{' '}
-            <Link
-              className="hover-highlight-red"
-              content="🔑 quantum key distribution"
-              href="/projects/#quantum"
-            >
-              🔑 quantum key distribution
-            </Link>
-            {''}, an unbreakable cryptography method, in my bedroom
-          </p>
         </h2>
         <h2 className={diamondListClass}>
           <strong>stats breakdown:</strong>
-          <p className={arrowListClass}>10x hackathons won (in a row), 4 organized, 3 judged</p>
+          <p className={arrowListClass}>10x hackathons won in a row (13 wins total), 4 organized, 3 judged</p>
           <p className={arrowListClass}>
             AIME &#39;25 qualifier, Ivy League Model UN champion, 1560 SAT
           </p>

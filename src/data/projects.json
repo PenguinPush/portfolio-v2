@@ -36,6 +36,18 @@
     "openMessage": "🍇 Visit jamhacks.ca"
   },
   {
+    "id": "cardiovascular",
+    "name": "🫀 Cardiovascular Risk Analyser",
+    "description": [
+    "This full-stack tool and ML model predicts heart attacks upon ER intake by processing handwritten medical notes using Cohere's Parse model, and escalates the alert to clinicians.",
+    "The prediction model achieves 0.885 AUROC and 0.4% ECE across 3,000 encounters. I trained it with techniques like data masking and semantic feature extraction to handle incomplete data.",
+    "Since the model is trained on confidential data, I can't provide a demo, but pictures are linked below :)"
+  ],
+    "techStack": ["Python", "XGBoost", "BGE-large", "Cohere", "ONNX", "SHAP", "FastAPI", "SQLite"],
+    "demo": "https://drive.google.com/drive/folders/1Yys8l3C-__lOP_0g9zE7Xqy9o-886Oe5?usp=sharing",
+    "openMessage": "🫀 View Photos"
+  },
+  {
     "id": "faunadex",
     "name": "🐻 FaunaDex",
     "description": [
@@ -46,18 +58,6 @@
     "techStack": ["OpenAI", "Google AI Platform", "Flask", "Next.js", "SQLite"],
     "demo": "https://faunadex.andrewd.ai/",
     "openMessage": "🐻 Visit Demo"
-  },
-  {
-    "id": "cardiovascular",
-    "name": "🫀 Cardiovascular Risk Analyser",
-    "description": [
-      "This full-stack tool and ML model predicts heart attacks upon ER intake by processing handwritten medical notes using Cohere's Parse model, and escalates the alert to clinicians.",
-      "The prediction model achieves 0.885 AUROC and 0.4% ECE across 3,000 encounters. I trained it with techniques like data masking and semantic feature extraction to handle incomplete data.",
-      "Since the model is trained on confidential data, I can't provide a demo, but pictures are linked below :)"
-    ],
-    "techStack": ["Python", "XGBoost", "BGE-large", "Cohere", "ONNX", "SHAP", "FastAPI", "SQLite"],
-    "demo": "https://drive.google.com/drive/folders/1Yys8l3C-__lOP_0g9zE7Xqy9o-886Oe5?usp=sharing",
-    "openMessage": "🫀 View Photos"
   },
   {
     "id": "goodminton",
