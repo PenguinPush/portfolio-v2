@@ -66,14 +66,6 @@ export default function AboutPage({}) {
         <h2 className={diamondListClass}>
           <strong>recently, i&#39;ve...</strong>
           <p className={arrowListClass}>
-            scaled{' '}
-            <Link className="hover-highlight-red" content="🍇 JAMHacks" href="/projects/#jamhacks">
-              🍇 JAMHacks
-            </Link>
-            {''}, Canada&#39;s largest high school hackathon, by +42% hackers as it&#39;s head
-            organizer & lead software engineer
-          </p>
-          <p className={arrowListClass}>
             built an{' '}
             <Link
               className="hover-highlight-red"
@@ -102,6 +94,14 @@ export default function AboutPage({}) {
             >
               🇨🇦 diplomatic event
             </Link>{' '} with federal ministers
+          </p>
+          <p className={arrowListClass}>
+            scaled{' '}
+            <Link className="hover-highlight-red" content="🍇 JAMHacks" href="/projects/#jamhacks">
+              🍇 JAMHacks
+            </Link>
+            {''}, Canada&#39;s largest high school hackathon, by +42% hackers as it&#39;s head
+            organizer & lead software engineer
           </p>
           <p className={arrowListClass}>
             built a semantic animal{' '}
