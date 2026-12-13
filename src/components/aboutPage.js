@@ -93,7 +93,7 @@ export default function AboutPage({}) {
               target="_blank"
             >
               🇨🇦 diplomatic event
-            </Link>{' '} by invitation of the Prime Minister's Office
+            </Link>{' '} by invitation of the Prime Minister&#39;s Office
           </p>
           <p className={arrowListClass}>
             scaled{' '}
