@@ -7,29 +7,9 @@
       "I built it to solve my own photography problem: taking multiple photos of the same shot for the best take means you'll have to sort through thousands of photos afterwards.",
       "Released on macOS, Windows, and Linux -- feel free to contribute :)"
     ],
-    "techStack": [
-      "Java",
-      "Perceptual Hash",
-      "Open Source"
-    ],
+    "techStack": ["Java", "Perceptual Hash", "Open Source"],
     "demo": "https://github.com/PenguinPush/cullergrader",
     "openMessage": "📸 Open in Github"
-  },
-  {
-    "id": "jamhacks",
-    "name": "🍇 JAMHacks",
-    "description": [
-      "JAMHacks is Canada's largest high school hackathon, bringing high schoolers from across Canada together to learn and build for a weekend in Waterloo.",
-      "This year, we scaled up the hackathon by 41.5% more attendees this year, making JAMHacks 10 the largest iteration to date!",
-      "I worked on JAMHacks' website and portal with React, Node.js, and MongoDB, which amassed 1,000+ registered users and 12,000+ monthly visits."
-    ],
-    "techStack": [
-      "React",
-      "Node.js",
-      "MongoDB"
-    ],
-    "demo": "https://jamhacks.ca",
-    "openMessage": "🍇 Visit jamhacks.ca"
   },
   {
     "id": "qnxplorer",
@@ -39,15 +19,21 @@
       "In order to squeeze three models on the Raspberry Pi 5, I scheduled the inferences to only run one model at a time depending on the car's state, and overrode the fan's system to constantly run on full blast.",
       "You can view a video of QNXplorer on the Devpost link below."
     ],
-    "techStack": [
-      "OpenAI",
-      "Google AI Platform",
-      "Flask",
-      "Next.js",
-      "SQLite"
-    ],
+    "techStack": ["OpenAI", "Google AI Platform", "Flask", "Next.js", "SQLite"],
     "demo": "https://devpost.com/software/qnxplorer",
     "openMessage": "🏎 Open in Devpost"
+  },
+  {
+    "id": "jamhacks",
+    "name": "🍇 JAMHacks",
+    "description": [
+      "JAMHacks is Canada's largest high school hackathon, bringing high schoolers from across Canada together to learn and build for a weekend in Waterloo.",
+      "This year, we scaled up the hackathon by 41.5% more attendees this year, making JAMHacks 10 the largest iteration to date!",
+      "I worked on JAMHacks' website and portal with React, Node.js, and MongoDB, which amassed 1,000+ registered users and 12,000+ monthly visits."
+    ],
+    "techStack": ["React", "Node.js", "MongoDB"],
+    "demo": "https://jamhacks.ca",
+    "openMessage": "🍇 Visit jamhacks.ca"
   },
   {
     "id": "faunadex",
@@ -57,15 +43,32 @@
       "It supports 9,641 species, 4.7x more than Google SpeciesNet's 2,066. I've also published the dataset on Hugging Face, where it has 100+ downloads.",
       "Try it yourself in the demo below!"
     ],
-    "techStack": [
-      "OpenAI",
-      "Google AI Platform",
-      "Flask",
-      "Next.js",
-      "SQLite"
-    ],
+    "techStack": ["OpenAI", "Google AI Platform", "Flask", "Next.js", "SQLite"],
     "demo": "https://faunadex.andrewd.ai/",
-    "openMessage": "🐻 View Demo"
+    "openMessage": "🐻 Visit Demo"
+  },
+  {
+    "id": "cardiovascular",
+    "name": "🫀 Cardiovascular Risk Analyser",
+    "description": [
+      "This full-stack tool and ML model predicts heart attacks upon ER intake by processing handwritten medical notes using Cohere's Parse model, and escalates the alert to clinicians.",
+      "The prediction model achieves 0.885 AUROC and 0.4% ECE across 3,000 encounters. I trained it with techniques like data masking and semantic feature extraction to handle incomplete data.",
+      "Since the model is trained on confidential data, I can't provide a demo, but pictures are linked below :)"
+    ],
+    "techStack": ["Python", "XGBoost", "BGE-large", "Cohere", "ONNX", "SHAP", "FastAPI", "SQLite"],
+    "demo": "https://drive.google.com/drive/folders/1Yys8l3C-__lOP_0g9zE7Xqy9o-886Oe5?usp=sharing",
+    "openMessage": "🫀 View Photos"
+  },
+  {
+    "id": "goodminton",
+    "name": "🏸 Goodminton",
+    "description": [
+      "Goodminton automatically tracks your badminton game from your phone by simulating it's own version of your court and birdie.",
+      "It combines depth estimation, motion isolation, trajectory modeling (supported by your phone's gyroscope to check for gravity), and iPhone LiDAR for reliable position tracking, and uses a CV model to determine the court's boundaries."
+    ],
+    "techStack": ["Ignition Hacks Winner", "YOLOv8", "Roboflow", "Next.js", "Flask"],
+    "demo": "https://devpost.com/software/goodminton",
+    "openMessage": "🏸 Open in Devpost"
   },
   {
     "id": "protosynthesis",
@@ -86,34 +89,13 @@
     "openMessage": "⚙️ Open in Devpost"
   },
   {
-    "id": "goodminton",
-    "name": "🏸 Goodminton",
-    "description": [
-      "Goodminton automatically tracks your badminton game from your phone by simulating it's own version of your court and birdie.",
-      "It combines depth estimation, motion isolation, trajectory modeling (supported by your phone's gyroscope to check for gravity), and iPhone LiDAR for reliable position tracking, and uses a CV model to determine the court's boundaries."
-    ],
-    "techStack": [
-      "Ignition Hacks Winner",
-      "YOLOv8",
-      "Roboflow",
-      "Next.js",
-      "Flask"
-    ],
-    "demo": "https://devpost.com/software/goodminton",
-    "openMessage": "🏸 Open in Devpost"
-  },
-  {
     "id": "pickle",
     "name": "🥒 Pickle",
     "description": [
       "Pickle is an emergency response app that keeps you and your loved ones safe amidst disaster without the need for an internet connection.",
       "Through Twilio, Pickle shares your location and status during emergencies purely through SMS messages. It also feeds anonymous data into a heatmap for disaster responders, and offers a Cohere-powered survival assistant over text."
     ],
-    "techStack": [
-      "DeltaHacks Winner",
-      "Twilio",
-      "Cohere"
-    ],
+    "techStack": ["DeltaHacks Winner", "Twilio", "Cohere"],
     "demo": "https://devpost.com/software/pickle-2sjc9y",
     "openMessage": "🥒 Open in Devpost"
   },
@@ -124,11 +106,7 @@
       "Nimbus puts the power of precise drone flight into the hands (or lack thereof, it's hands-free!) of anyone by combining voice and camera input to convert what you see into precise drone actions.",
       "When given a command, it leverages Freesolo's LLM fine-tuning to handle contextual prompts like: \"fly to the pillar in the distance\" and convert verbal instructions into drone actions."
     ],
-    "techStack": [
-      "ElevenLabs",
-      "Fine-Tuning",
-      "Gemini"
-    ],
+    "techStack": ["ElevenLabs", "Fine-Tuning", "Gemini"],
     "demo": "https://devpost.com/software/nimbus-n9x04s",
     "openMessage": "🚁 Open in Devpost"
   },
@@ -139,11 +117,8 @@
       "Quantum Key Distribution is an encryption method used by governments around the world to securely transmit data by encoding it in the superposition of polarized light.",
       "This project recreates that system by rotating motorized half/quarter-waveplates and polarizers to send bits in a manner that destroys the data if intercepted."
     ],
-    "techStack": [
-      "Arduino",
-      "Quantum Mechanics"
-    ],
+    "techStack": ["Arduino", "Quantum Mechanics"],
     "demo": "https://youtu.be/hVg9TDSrWFY",
-    "openMessage": "🔑 Watch My Demo"
+    "openMessage": "🔑 View Demo"
   }
 ]
